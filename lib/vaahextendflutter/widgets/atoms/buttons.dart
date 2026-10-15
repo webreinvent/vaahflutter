@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
+import '../../helpers/icons.dart';
 
 typedef OnPressed = void Function()?;
 
@@ -240,8 +240,8 @@ class ButtonOutlinedWithIcon extends StatelessWidget {
           fontSize: fontSize,
         ),
       ),
-      icon: FaIcon(
-        iconData,
+      icon: VaahIconWidget(
+        icon: iconData,
         size: iconSize,
       ),
     );
@@ -388,8 +388,8 @@ class ButtonIcon extends StatelessWidget {
           onTap: onPressed,
           child: Padding(
             padding: padding ?? allPadding8,
-            child: FaIcon(
-              iconData,
+            child: VaahIconWidget(
+              icon: iconData,
               size: iconSize,
               color: color ?? getColorForButtonType(buttonType ?? ButtonType.primary),
             ),

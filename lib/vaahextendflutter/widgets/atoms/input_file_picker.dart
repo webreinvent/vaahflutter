@@ -5,6 +5,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
+import '../../helpers/icons.dart';
 
 class InputFilePicker extends StatefulWidget {
   final String label;
@@ -78,8 +79,8 @@ class _InputFilePickerState extends State<InputFilePicker> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                FaIcon(
-                  asset(),
+                VaahIconWidget(
+                  icon: asset(),
                   size: getFontSize() * 1.3,
                   color: widget.iconColor ?? AppTheme.colors['white'],
                 ),
@@ -160,7 +161,7 @@ class _InputFilePickerState extends State<InputFilePicker> {
     }
   }
 
-  FaIconData asset() {
-    return FontAwesomeIcons.file;
+  IconData asset() {
+    return FontAwesomeIcons.file.data;
   }
 }

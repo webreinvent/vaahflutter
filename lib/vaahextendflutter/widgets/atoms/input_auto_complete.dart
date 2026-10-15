@@ -5,6 +5,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
+import '../../helpers/icons.dart';
 
 class InputAutoComplete extends StatefulWidget {
   final String label;
@@ -180,8 +181,8 @@ class _InputAutoCompleteState extends State<InputAutoComplete> {
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        FaIcon(
-                          widget.icon ?? FontAwesomeIcons.angleDown,
+                        VaahIconWidget(
+                          icon: widget.icon ?? FontAwesomeIcons.angleDown.data,
                           size: getFontSize() * 1.3,
                           color: widget.iconColor ?? AppTheme.colors['white'],
                         ),
