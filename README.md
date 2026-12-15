@@ -19,7 +19,7 @@ To change minimum requirement of dart and flutter change the `sdk and flutter` v
 
 ### Platform requirements
 
-- **Android:** minimum SDK `24` (Android 7.0) — driven by `flutter.minSdkVersion` in `android/app/build.gradle`.
+- **Android:** minimum SDK `24` (Android 7.0) — driven by `flutter.minSdkVersion` in `android/app/build.gradle`. Exact local notifications require the user-granted `SCHEDULE_EXACT_ALARM` permission on Android 12+; when it is not granted, scheduling automatically falls back to inexact alarms (notifications may arrive late).
 - **iOS:** minimum deployment target `15.0` — set in `ios/Podfile` and `Runner.xcodeproj` (Flutter 3.47 template default).
 
 <hr />

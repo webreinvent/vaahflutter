@@ -20,8 +20,10 @@ abstract class RemoteNotifications {
   static Stream<DeepLink> get notificationDeepLinkStream =>
       _notificationDeepLinkController.stream;
 
+  static bool _initialized = false;
+
   static Future<void> init() async {
-    if (_env.oneSignalConfig == null) return;
+    if (_env.oneSignalConfig == null || _initialized) return;
 
     if (kDebugMode) {
       await OneSignal.Debug.setLogLevel(OSLogLevel.info);
@@ -33,6 +35,7 @@ abstract class RemoteNotifications {
 
     OneSignal.Notifications.addForegroundWillDisplayListener(_handleWillDisplayNotification);
     OneSignal.Notifications.addClickListener(_handleNotificationClick);
+    _initialized = true;
   }
 
   static void dispose() {
@@ -40,6 +43,7 @@ abstract class RemoteNotifications {
     OneSignal.Notifications.removeClickListener(_handleNotificationClick);
     _notificationDeepLinkController.close();
     _notificationDeepLinkController = StreamController<DeepLink>();
+    _initialized = false;
   }
 
   static Future<bool?> askPermission() async {
@@ -56,11 +60,11 @@ abstract class RemoteNotifications {
     await OneSignal.login(userid);
     if (email != null) await OneSignal.User.addEmail(email);
     if (phone != null) await OneSignal.User.addSms(phone);
-    OneSignal.User.pushSubscription.optIn();
+    await OneSignal.User.pushSubscription.optIn();
   }
 
   static Future<void> unsubscribe() async {
-    OneSignal.User.pushSubscription.optOut();
+    await OneSignal.User.pushSubscription.optOut();
     await OneSignal.logout();
   }
 
