@@ -5,7 +5,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
-import '../../helpers/icons.dart';
+import 'icons.dart';
 
 class InputFilePicker extends StatefulWidget {
   final String label;
@@ -130,6 +130,7 @@ class _InputFilePickerState extends State<InputFilePicker> {
       return;
     }
 
+    if (!mounted) return;
     setState(() {
       _controller.text = files.map((element) => element.name).toList().join(', ');
     });

@@ -79,7 +79,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.small,",
             "    label: 'Small',",
             "    prefixIcon: FontAwesomeIcons.user.data,",
@@ -91,7 +91,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.medium,",
             "    label: 'Medium',",
             "    prefixIcon: FontAwesomeIcons.user.data,",
@@ -103,7 +103,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.large,",
             "    label: 'Large',",
             "    prefixIcon: FontAwesomeIcons.user.data,",
@@ -115,7 +115,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    label: 'Search',",
             "    suffixIcon: FontAwesomeIcons.magnifyingGlass.data,",
             "),",
@@ -126,7 +126,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    label: 'Search',",
             "    prefixOnTap: () {",
             "        Alerts.showSuccessToast!(content: 'Prefix icon onTap');",

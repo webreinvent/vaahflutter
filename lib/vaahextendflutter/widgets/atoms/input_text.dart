@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
-import '../../helpers/icons.dart';
+import 'icons.dart';
 
 class InputText extends StatelessWidget {
   final String? label;

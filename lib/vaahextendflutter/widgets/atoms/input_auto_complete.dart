@@ -5,7 +5,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
-import '../../helpers/icons.dart';
+import 'icons.dart';
 
 class InputAutoComplete extends StatefulWidget {
   final String label;
