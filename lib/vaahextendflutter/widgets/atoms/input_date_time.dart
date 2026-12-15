@@ -5,6 +5,7 @@ import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/date_time.dart';
 import '../../helpers/enums.dart';
+import 'icons.dart';
 
 enum PickerType { dateOnly, timeOnly, dateAndTime }
 
@@ -86,8 +87,8 @@ class _InputDateTimeState extends State<InputDateTime> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                FaIcon(
-                  asset(),
+                VaahIconWidget(
+                  icon: asset(),
                   size: getFontSize() * 1.3,
                   color: widget.iconColor ?? AppTheme.colors['white'],
                 ),
@@ -136,11 +137,11 @@ class _InputDateTimeState extends State<InputDateTime> {
   IconData asset() {
     switch (widget.pickerType) {
       case PickerType.dateOnly:
-        return FontAwesomeIcons.calendarDay;
+        return FontAwesomeIcons.calendarDay.data;
       case PickerType.timeOnly:
-        return FontAwesomeIcons.clock;
+        return FontAwesomeIcons.clock.data;
       case PickerType.dateAndTime:
-        return FontAwesomeIcons.calendarXmark;
+        return FontAwesomeIcons.calendarXmark.data;
     }
   }
 

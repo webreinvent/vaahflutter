@@ -23,27 +23,27 @@ class InputIconsPreview extends StatelessWidget {
       children: [
         Text('Input Icons', style: heading),
         verticalMargin16,
-        const InputText(
+        InputText(
           size: InputSize.small,
           label: 'Small',
-          prefixIcon: FontAwesomeIcons.user,
+          prefixIcon: FontAwesomeIcons.user.data,
         ),
         verticalMargin8,
-        const InputText(
+        InputText(
           size: InputSize.medium,
           label: 'Medium',
-          prefixIcon: FontAwesomeIcons.user,
+          prefixIcon: FontAwesomeIcons.user.data,
         ),
         verticalMargin8,
-        const InputText(
+        InputText(
           size: InputSize.large,
           label: 'Large',
-          prefixIcon: FontAwesomeIcons.user,
+          prefixIcon: FontAwesomeIcons.user.data,
         ),
         verticalMargin8,
-        const InputText(
+        InputText(
           label: 'Search',
-          suffixIcon: FontAwesomeIcons.magnifyingGlass,
+          suffixIcon: FontAwesomeIcons.magnifyingGlass.data,
         ),
         verticalMargin8,
         InputText(
@@ -54,9 +54,9 @@ class InputIconsPreview extends StatelessWidget {
           suffixOnTap: () {
             Alerts.showErrorToast!(content: 'Suffix icon onTap');
           },
-          prefixIcon: FontAwesomeIcons.user,
+          prefixIcon: FontAwesomeIcons.user.data,
           prefixIconColor: AppTheme.colors['primary'],
-          suffixIcon: FontAwesomeIcons.magnifyingGlass,
+          suffixIcon: FontAwesomeIcons.magnifyingGlass.data,
           suffixIconColor: AppTheme.colors['primary'],
         ),
       ],
@@ -79,10 +79,10 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.small,",
             "    label: 'Small',",
-            "    prefixIcon: FontAwesomeIcons.user,",
+            "    prefixIcon: FontAwesomeIcons.user.data,",
             "),",
           ],
         ),
@@ -91,10 +91,10 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.medium,",
             "    label: 'Medium',",
-            "    prefixIcon: FontAwesomeIcons.user,",
+            "    prefixIcon: FontAwesomeIcons.user.data,",
             "),",
           ],
         ),
@@ -103,10 +103,10 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    size: InputSize.large,",
             "    label: 'Large',",
-            "    prefixIcon: FontAwesomeIcons.user,",
+            "    prefixIcon: FontAwesomeIcons.user.data,",
             "),",
           ],
         ),
@@ -115,9 +115,9 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    label: 'Search',",
-            "    suffixIcon: FontAwesomeIcons.magnifyingGlass,",
+            "    suffixIcon: FontAwesomeIcons.magnifyingGlass.data,",
             "),",
           ],
         ),
@@ -126,7 +126,7 @@ class InputIconsCode extends StatelessWidget {
         verticalMargin4,
         const CodePreview(
           code: [
-            "const InputText(",
+            "InputText(",
             "    label: 'Search',",
             "    prefixOnTap: () {",
             "        Alerts.showSuccessToast!(content: 'Prefix icon onTap');",
@@ -134,9 +134,9 @@ class InputIconsCode extends StatelessWidget {
             "    suffixOnTap: () {",
             "        Alerts.showErrorToast!(content: 'Suffix icon onTap');",
             "    },",
-            "    prefixIcon: FontAwesomeIcons.user,",
+            "    prefixIcon: FontAwesomeIcons.user.data,",
             "    prefixIconColor: AppTheme.colors['primary'],",
-            "    suffixIcon: FontAwesomeIcons.magnifyingGlass,",
+            "    suffixIcon: FontAwesomeIcons.magnifyingGlass.data,",
             "    suffixIconColor: AppTheme.colors['primary'],",
             "),",
           ],

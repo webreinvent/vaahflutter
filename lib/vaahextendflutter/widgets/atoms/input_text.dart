@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
 import '../../app_theme.dart';
 import '../../helpers/constants.dart';
 import '../../helpers/enums.dart';
+import 'icons.dart';
 
 class InputText extends StatelessWidget {
   final String? label;
@@ -92,8 +92,8 @@ class InputText extends StatelessWidget {
                 child: Center(
                   child: Container(
                     margin: horizontalPadding4,
-                    child: FaIcon(
-                      prefixIcon,
+                    child: VaahIconWidget(
+                      icon: prefixIcon,
                       size: getFontSize() * 1.15,
                       color: prefixIconColor ?? AppTheme.colors['black']!.shade400,
                     ),
@@ -111,8 +111,8 @@ class InputText extends StatelessWidget {
                 child: Center(
                   child: Container(
                     margin: horizontalPadding4,
-                    child: FaIcon(
-                      suffixIcon,
+                    child: VaahIconWidget(
+                      icon: suffixIcon,
                       size: getFontSize() * 1.15,
                       color: suffixIconColor ?? AppTheme.colors['black']!.shade400,
                     ),
