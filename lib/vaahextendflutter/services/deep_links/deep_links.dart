@@ -137,12 +137,12 @@ abstract class DeepLinks {
   /// and have the target page exchange it for real credentials over TLS via
   /// `Api`. The consuming page must validate the token and never treat `auth`
   /// as an authenticated identity.
-  static Future<String?> createLink({
+  static String? createLink({
     required String domain,
     String? path,
     Object? data,
     Object? auth,
-  }) async {
+  }) {
     try {
       final String parameters = jsonEncode({
         "path": path,
@@ -181,7 +181,7 @@ abstract class DeepLinks {
         // expected, not an error. Only warn when a payload is present but
         // isn't a JSON object (e.g. a bare string or number): a malformed
         // deep link. Log the origin only — never the payload (incl. `auth`).
-        if (uri.queryParameters.containsKey('payload')) {
+        if (payload != null) {
           Log.warning(
             "Deep link payload is not a JSON object; ignoring",
             data: {"origin": _linkOrigin(uri)},

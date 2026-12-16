@@ -10,6 +10,7 @@
   "enable_local_logs": false,
   "enable_cloud_logs": false,
   "enable_api_log_interceptor": false,
+  "deep_links_enabled": true,
   "cloud_logging_service": "no_service",
   "sentry_config": null,
   "datadog_config": null,

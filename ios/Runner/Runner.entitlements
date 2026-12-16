@@ -6,7 +6,7 @@
 	<string>development</string>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
-		<string>applinks:YOUR_FIREBASE_APP_DYNAMIC_LINK_PREFIX.page.link</string>
+		<string>applinks:YOUR_APP_LINK_DOMAIN</string>
 	</array>
 	<key>com.apple.security.application-groups</key>
 	<array>
