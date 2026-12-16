@@ -19,8 +19,8 @@ To change minimum requirement of dart and flutter change the `sdk and flutter` v
 
 ### Platform requirements
 
-- **Android:** minimum SDK `24` (Android 7.0) — driven by `flutter.minSdkVersion` in `android/app/build.gradle`. Exact local notifications require the user-granted `SCHEDULE_EXACT_ALARM` permission on Android 12+; when it is not granted, scheduling automatically falls back to inexact alarms (notifications may arrive late).
-- **iOS:** minimum deployment target `15.0` — set in `ios/Podfile` and `Runner.xcodeproj` (Flutter 3.47 template default).
+- **Android:** minimum SDK `24` (Android 7.0) — driven by `flutter.minSdkVersion` in `android/app/build.gradle`. Exact local notifications require the user-granted `SCHEDULE_EXACT_ALARM` permission on Android 12+; when it is not granted, scheduling automatically falls back to inexact alarms (notifications may arrive late). App links: replace `YOUR_APP_LINK_DOMAIN` in `android/app/src/main/AndroidManifest.xml` with your own https domain and host your `assetlinks.json` at `https://<domain>/.well-known/assetlinks.json`.
+- **iOS:** minimum deployment target `15.0` — set in `ios/Podfile` and `Runner.xcodeproj` (Flutter 3.47 template default). Deep links (App Links): replace `YOUR_APP_LINK_DOMAIN` in `ios/Runner/Runner.entitlements` with your own https domain and host `apple-app-site-association` at `https://<domain>/.well-known/apple-app-site-association`.
 
 <hr />
 
